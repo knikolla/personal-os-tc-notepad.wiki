@@ -67,6 +67,15 @@ The project is inactive, and there was no interest from prospective maintainers.
 [0]. https://lists.openstack.org/pipermail/openstack-discuss/2023-April/033346.html
 [1]. https://review.opendev.org/c/openstack/governance/+/880014
 
+Gate status
+-----------
+Every week we have a look at the overall status of the "gate". In the last meeting the status was reported and not super healthy[0].
+
+* The U-C bump broke Glance's functional test and there is a desire to put Glance's functional tests behind the U-C gate so that future breakages are caught before they happen.
+* It was also reported that we were seeing some guest kernel crashes on volume tests. These may be related to nested virtualization.
+
+[0]. https://meetings.opendev.org/meetings/tc/2023/tc.2023-04-11-17.59.log.html#l-33
+
 
 Changes
 =======
