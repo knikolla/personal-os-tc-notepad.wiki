@@ -48,21 +48,25 @@ Patrole retirement
 ------------------
 As notified on the mailing list yesterday[0] and by a patch proposed to the governance repo[1], the Patrole project is being retired.
 The project is inactive, and there was no interest from prospective maintainers.
+
 [0]. https://lists.openstack.org/pipermail/openstack-discuss/2023-April/033346.html
 [1]. https://review.opendev.org/c/openstack/governance/+/880014
-
-
-
-
 
 
 Changes
 =======
 * Merged
+  * Add ovn-bgp-agent to Neutron governed projects (project-update) | https://review.opendev.org/c/openstack/governance/+/879455
+  * Add xstatic-angular-fileupload as Horizon team deliverables (project-update) | https://review.opendev.org/c/openstack/governance/+/873845
 * New Open
-  * 880014: Retire patrole | https://review.opendev.org/c/openstack/governance/+/880014
-* Abandoned
+  * Appoint Jerry Zhou as Sahara PTL (formal-vote) | https://review.opendev.org/c/openstack/governance/+/879847
+  * Retire patrole (project-update) | https://review.opendev.org/c/openstack/governance/+/880014
+  * Correct the old deprecated policies removal timeline for SLURP release (formal-vote) | https://review.opendev.org/c/openstack/governance/+/880238
+  * Add missing governance-sigs repo in technical-committee-repos.yaml (project-update) | https://review.opendev.org/c/openstack/governance/+/880237
+  * Retire puppet-rally - Step 3: Retire Repository (project-update) | https://review.opendev.org/c/openstack/governance/+/880018
 * Open
+  * Deprecate TripleO (formal-vote) | https://review.opendev.org/c/openstack/governance/+/877132
+* Abandoned
 
 How to contact the TC
 =====================
