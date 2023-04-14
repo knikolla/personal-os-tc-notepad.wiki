@@ -39,10 +39,25 @@ Here’s another edition of “What’s happening on the Technical Committee.”
 
 Meeting
 =======
-The Technical Committee met on April 11 on the #openstack-tc channel on OFTC IRC.
+The Technical Committee met on April 11 on the #openstack-tc channel on OFTC IRC. The next weekly meeting will happen on April 18th. For more information visit https://wiki.openstack.org/wiki/Meetings/TechnicalCommittee#Next_Meeting
 
 Happenings
 ==========
+
+Final call for Winstackers (and Windows Support)
+------------------------------------------------
+Cloudbase Solutions are no longer in a position to maintain support for running OpenStack on Windows and have also ceased operation of their 3rd party CI for the windows support across a number of OpenStack projects.
+
+This is the final call for any maintainers to step forward for maintaining Winstackers if this feature is important to them in OpenStack[0][1].
+
+[0]. https://lists.openstack.org/pipermail/openstack-discuss/2023-April/033342.html
+[1]. https://lists.openstack.org/pipermail/openstack-discuss/2023-April/033273.html
+
+Final call for Vitrage maintainers
+----------------------------------
+This is the final call for maintainers. If anyone is using or interested in this project, this is the right time to step up. If there is no response by the end of April 2023, we will discuss the retirement of this project.[0]
+
+[0]. https://lists.openstack.org/pipermail/openstack-discuss/2023-April/033348.html
 
 Patrole retirement
 ------------------
@@ -58,15 +73,15 @@ Changes
 * Merged
   * Add ovn-bgp-agent to Neutron governed projects (project-update) | https://review.opendev.org/c/openstack/governance/+/879455
   * Add xstatic-angular-fileupload as Horizon team deliverables (project-update) | https://review.opendev.org/c/openstack/governance/+/873845
+  * Retire puppet-tacker - Step 3: Retire Repository (project-update) | https://review.opendev.org/c/openstack/governance/+/875295
 * New Open
   * Appoint Jerry Zhou as Sahara PTL (formal-vote) | https://review.opendev.org/c/openstack/governance/+/879847
   * Retire patrole (project-update) | https://review.opendev.org/c/openstack/governance/+/880014
   * Correct the old deprecated policies removal timeline for SLURP release (formal-vote) | https://review.opendev.org/c/openstack/governance/+/880238
   * Add missing governance-sigs repo in technical-committee-repos.yaml (project-update) | https://review.opendev.org/c/openstack/governance/+/880237
   * Retire puppet-rally - Step 3: Retire Repository (project-update) | https://review.opendev.org/c/openstack/governance/+/880018
-* Open
-  * Deprecate TripleO (formal-vote) | https://review.opendev.org/c/openstack/governance/+/877132
-* Abandoned
+* All Open
+  * https://review.opendev.org/q/project:openstack/governance+status:open
 
 How to contact the TC
 =====================
